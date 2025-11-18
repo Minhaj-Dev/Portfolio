@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* Set the color of all icons to white */
+        .fa, .fa-solid, .fa-brands {
+            color: white !important;
+        }
+
+        /* Ensure all icons are the same size */
+        .fa-location-dot, .fa-envelope, .fa-clock, .fa-phone, .fa-facebook, .fa-instagram, .fa-youtube {
+            font-size: 1.25rem;
+        }
+
+        /* Tooltip custom styles */
+        .tooltip-inner {
+            background-color: black !important;
+            color: white !important;
+            font-size: 0.8rem;
+            text-align: center; /* Ensure tooltip content is centered */
+        }
+
+        .tooltip-arrow {
+            border-top-color: black !important; /* Match the tooltip background */
+        }
+
+        /* Tooltip responsive adjustments */
+        .tooltip {
+            max-width: 250px; /* Prevent tooltips from being too wide */
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container-fluid {
+                padding: 20px;
+            }
+
+            .fa-location-dot, .fa-envelope, .fa-clock, .fa-phone, .fa-facebook, .fa-instagram, .fa-youtube {
+                font-size: 1rem;
+            }
+
+            .col-md-6 {
+                text-align: center;
+                padding-bottom: 15px;
+            }
+
+            .col-md-6.text-md-end {
+                text-align: center !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid" style="background-color: #01889c; margin: 0 !important; padding: 0 !important; overflow-x: hidden;">
+        <div class="row">
+            <!-- Left column for tooltips -->
+            <div class="col-md-6 col-12 text-center text-md-start">
+                <p class="mt-3 px-2 px-md-5">
+                    <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="Shop#1,  D12, Naveed cottages, block 17, Gulistan e Johar, Karachi">
+                        <i class="fa-solid fa-location-dot"></i> 
+                    </span> |
+                    <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="dcbracesandfaces@gmail.com">
+                        <i class="fa-solid fa-envelope"></i> 
+                    </span> |
+                    <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="11:00 AM - 9:00 PM">
+                        <i class="fa-solid fa-clock"></i> 
+                    </span> |
+                    <span data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true" title="03312318157/03053607751">
+                        <i class="fa-solid fa-phone"></i> 
+                    </span>
+                </p>
+            </div>
+
+            <!-- Right column for social media links -->
+            <div class="col-md-6 col-12 text-center text-md-end">
+                <p class="mt-3 px-2 px-md-5">
+                    <a href="https://www.facebook.com/share/15ZEWgB4s8/" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/bracesandfaces_dc" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom" title="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light" style="overflow-x: hidden;">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="images/logo.png" alt=""></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" data-bs-toggle="dropdown">Services</a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="service_metal_braces.html">Metal Braces</a></li>
+                  <li><a class="dropdown-item" href="service_orthodontic.html">Orthodontics</a></li>
+                  <li><a class="dropdown-item" href="clear-invisile-aligers.html">Clear Invisible Aligners</a></li>
+                  <li><a class="dropdown-item" href="invisible-dental-braces.html">Invisible Dental Braces</a></li>
+                  <li><a class="dropdown-item" href="ceramic-invisle-braces.html">Ceramic Invisible Braces</a></li>
+                  <li><a class="dropdown-item" href="service_dental_implant.html">Single Dental Implant</a></li>
+                  <li><a class="dropdown-item" href="service_sinus_lifting.html">Sinus Lifting</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+            </ul>
+            <form class="d-flex">
+              <a href="mailto:dcbracesandfaces@gmail.com" class="btn" style="border:1px solid #01889c;color:#01889c;font-weight: bold;">Book an Appointment</a>
+            </form>
+          </div>
+        </div>
+      </nav>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script>
+        // Enable Bootstrap tooltips with custom Popper.js configuration
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl, {
+                popperConfig: {
+                    modifiers: [
+                        {
+                            name: 'offset',
+                            options: {
+                                offset: [0, 8], // Adjust the offset as needed [x, y]
+                            },
+                        },
+                    ],
+                },
+            });
+        });
+    </script>
+</body>
+</html>
